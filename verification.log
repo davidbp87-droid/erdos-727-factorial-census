@@ -1,0 +1,6 @@
+brute counts n<=100000: {2: 913, 3: 67, 4: 4, 5: 0}
+checkpoint + OEIS A389396 control (913) OK
+solution lines verified by Legendre: 13188
+k=4..7 counts match solution list OK
+PASS
+clean-copy test 2026-12-25: fresh copy, compiled from scratch, small-N run matched checkpoints, verifier PASS
